@@ -1,0 +1,125 @@
+.catalog-intro {
+  padding: 1rem 0 2rem;
+  max-width: 650px;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.catalog-intro h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  margin: 0.6rem 0;
+}
+.catalog-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 12px;
+}
+.catalog-filters label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+}
+.catalog-filters input,
+.catalog-filters select {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: white;
+}
+.catalog-filters button {
+  background: var(--accent);
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  align-self: end;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.product-grid article {
+  background: white;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.product-grid a {
+  text-decoration: none;
+}
+.product-grid img,
+.gallery img,
+.image-unavailable {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.image-unavailable {
+  display: grid;
+  place-items: center;
+  background: #e7ebe6;
+}
+nav[aria-label="Pagination"] {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+.variants {
+  list-style: none;
+  padding: 0;
+}
+.variants li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.variants small {
+  grid-column: 1 / -1;
+  overflow-wrap: anywhere;
+}
+.availability,
+.empty {
+  padding: 1rem;
+  background: #edf0e8;
+  border-radius: 6px;
+}
+@media (max-width: 700px) {
+  .catalog-filters {
+    grid-template-columns: 1fr 1fr;
+    padding: 1rem;
+  }
+  .product-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+  .product-detail {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+@media (max-width: 420px) {
+  .catalog-filters,
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}

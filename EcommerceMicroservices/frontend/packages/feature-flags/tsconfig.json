@@ -1,0 +1,8 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/feature-flags",
+    "declaration": true
+  },
+  "include": ["src/**/*"]
+}

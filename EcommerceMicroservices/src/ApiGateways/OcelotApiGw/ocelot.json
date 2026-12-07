@@ -1,0 +1,57 @@
+{
+  "Routes": [
+    {
+      "UpstreamPathTemplate": "/api/v1/categories",
+      "UpstreamHttpMethod": [ "GET" ],
+      "RouteIsCaseSensitive": true,
+      "DownstreamPathTemplate": "/api/v1/categories",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6002
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/products",
+      "UpstreamHttpMethod": [ "GET" ],
+      "RouteIsCaseSensitive": true,
+      "DownstreamPathTemplate": "/api/v1/products",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6002
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/products/{slug}",
+      "UpstreamHttpMethod": [ "GET" ],
+      "RouteIsCaseSensitive": true,
+      "DownstreamPathTemplate": "/api/v1/products/{slug}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6002
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/media/{assetKey}",
+      "UpstreamHttpMethod": [ "GET" ],
+      "RouteIsCaseSensitive": true,
+      "DownstreamPathTemplate": "/api/v1/media/{assetKey}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6002
+        }
+      ]
+    }
+  ],
+  "GlobalConfiguration": { "RequestIdKey": "X-Correlation-ID" }
+}

@@ -1,0 +1,6 @@
+# Explicit development-only fixture provisioning; merge with existing Product Compose files.
+services:
+  product.api:
+    environment:
+      ProductSampleMedia__ProvisionOnStartup: "true"
+      AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED

@@ -1,0 +1,34 @@
+name: Frontend Phase 01 foundations
+on:
+  pull_request:
+    paths: ['frontend/**', 'document/frontend/microfrontend/**', 'src/ApiGateways/OcelotApiGw/**', '.github/workflows/frontend-phase-01.yml']
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    env:
+      NX_DAEMON: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.22.0'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: npm ci
+      - run: npm run check
+      - run: npm run check:baseline
+      - run: npm audit
+      - run: dotnet restore ../src/ApiGateways/OcelotApiGw --locked-mode
+      - run: dotnet build ../src/ApiGateways/OcelotApiGw -c Release --no-restore
+      - run: npm run test:gateway
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test e2e/foundations.spec.ts
+      # Catalog E2E requires the provisioned Product/MySQL/Garage stack.
+      # Run npm run test:product and npm run test:browser in that environment.

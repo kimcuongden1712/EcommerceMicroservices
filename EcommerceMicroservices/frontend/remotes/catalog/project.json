@@ -1,0 +1,13 @@
+{
+  "name": "catalog",
+  "projectType": "library",
+  "sourceRoot": "remotes/catalog/src",
+  "tags": ["type:feature"],
+  "implicitDependencies": ["api-client", "ui", "observability"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": { "command": "tsc -p remotes/catalog/tsconfig.json" }
+    }
+  }
+}

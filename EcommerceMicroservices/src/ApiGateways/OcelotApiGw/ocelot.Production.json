@@ -1,0 +1,530 @@
+{
+  "GlobalConfiguration": {
+    "BaseUrl": "https://apigw-tedu.azurewebsites.net"
+  },
+  "Routes": [
+    {
+      "UpstreamPathTemplate": "/permissions/roles/{roleId}",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST"
+      ],
+      "DownstreamPathTemplate": "/api/permissions/roles/{roleId}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "identity-tedu.azurewebsites.net"
+        }
+      ],
+      "SwaggerKey": "identity-service",
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.read"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/permissions/roles/{roleId}/function/{function}/command/{command}",
+      "UpstreamHttpMethod": [
+        "DELETE"
+      ],
+      "DownstreamPathTemplate": "/api/permissions/roles/{roleId}/function/{function}/command/{command}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "identity-tedu.azurewebsites.net"
+        }
+      ],
+      "SwaggerKey": "identity-service",
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.delete"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/permissions/roles/{roleId}/update-permissions",
+      "UpstreamHttpMethod": [
+        "POST"
+      ],
+      "DownstreamPathTemplate": "/api/permissions/roles/{roleId}/update-permissions",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "identity-tedu.azurewebsites.net"
+        }
+      ],
+      "SwaggerKey": "identity-service",
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/categories",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteIsCaseSensitive": true,
+      "DownstreamPathTemplate": "/api/v1/categories",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "SwaggerKey": "product-service"
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/products",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteIsCaseSensitive": true,
+      "DownstreamPathTemplate": "/api/v1/products",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "SwaggerKey": "product-service"
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/products/{slug}",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteIsCaseSensitive": true,
+      "DownstreamPathTemplate": "/api/v1/products/{slug}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "SwaggerKey": "product-service"
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/media/{assetKey}",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteIsCaseSensitive": true,
+      "DownstreamPathTemplate": "/api/v1/media/{assetKey}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "SwaggerKey": "product-service"
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/categories",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/categories",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.read"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/categories",
+      "UpstreamHttpMethod": [
+        "POST"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/categories",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/categories/{id}",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/categories/{id}",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.read"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/categories/{id}",
+      "UpstreamHttpMethod": [
+        "PUT"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/categories/{id}",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/categories/{id}/status",
+      "UpstreamHttpMethod": [
+        "PUT"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/categories/{id}/status",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.read"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products",
+      "UpstreamHttpMethod": [
+        "POST"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.read"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}",
+      "UpstreamHttpMethod": [
+        "PUT"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}/status",
+      "UpstreamHttpMethod": [
+        "PUT"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}/status",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}/variants",
+      "UpstreamHttpMethod": [
+        "POST"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}/variants",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}/variants/{variantId}",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}/variants/{variantId}",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.read"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}/variants/{variantId}",
+      "UpstreamHttpMethod": [
+        "PUT"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}/variants/{variantId}",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}/variants/{variantId}/status",
+      "UpstreamHttpMethod": [
+        "PUT"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}/variants/{variantId}/status",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}/image-uploads",
+      "UpstreamHttpMethod": [
+        "POST"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}/image-uploads",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}/image-uploads/{uploadId}",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}/image-uploads/{uploadId}",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.read"
+        ]
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/api/v1/admin/products/{id}/images",
+      "UpstreamHttpMethod": [
+        "PUT"
+      ],
+      "DownstreamPathTemplate": "/api/v1/admin/products/{id}/images",
+      "SwaggerKey": "product-service",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "product-tedu.azurewebsites.net"
+        }
+      ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKeys": [
+          "Bearer"
+        ],
+        "AllowedScopes": [
+          "ecommerce_microservices_api.write"
+        ]
+      }
+    }
+  ],
+  "SwaggerEndPoints": [
+    {
+      "Key": "identity-service",
+      "Config": [
+        {
+          "Name": "Identity API",
+          "Version": "v1",
+          "Url": "https://identity-tedu.azurewebsites.net/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "product-service",
+      "Config": [
+        {
+          "Name": "Product API",
+          "Version": "v1",
+          "Url": "https://product-tedu.azurewebsites.net/swagger/v1/swagger.json"
+        }
+      ]
+    }
+  ]
+}

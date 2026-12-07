@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.nx/
+coverage/
+test-results/
+playwright-report/
+*.log
+!packages/
+!packages/**

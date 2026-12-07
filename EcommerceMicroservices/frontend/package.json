@@ -1,0 +1,46 @@
+{
+  "name": "ecommerce-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.22.0 <23",
+    "npm": ">=10.9.4 <11"
+  },
+  "packageManager": "npm@10.9.4",
+  "scripts": {
+    "shop": "nx serve shop-shell",
+    "admin": "nx serve admin-shell",
+    "build": "nx run-many -t build",
+    "typecheck": "tsc --noEmit",
+    "boundaries": "node tools/check-boundaries.cjs",
+    "format:check": "prettier --check .",
+    "verify:product": "node tools/verify-product-chain.cjs",
+    "test": "vitest run",
+    "test:gateway": "node --test tools/gateway-contract.test.cjs",
+    "test:product": "node --test tools/product-live.test.cjs",
+    "test:boundaries": "node --test tools/boundaries.test.cjs",
+    "check:baseline": "node tools/check-baseline.cjs",
+    "test:browser": "playwright test",
+    "check": "npm run format:check && npm run boundaries && npm run test:boundaries && npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "css-loader": "7.1.2",
+    "html-webpack-plugin": "5.6.6",
+    "nx": "24.1.0",
+    "prettier": "3.10.1",
+    "style-loader": "4.0.0",
+    "ts-loader": "9.5.4",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "webpack": "5.113.0",
+    "webpack-cli": "6.0.1",
+    "webpack-dev-server": "6.1.0"
+  }
+}

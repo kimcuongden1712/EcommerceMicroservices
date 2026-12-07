@@ -1,0 +1,22 @@
+{
+  "name": "admin-shell",
+  "projectType": "application",
+  "sourceRoot": "apps/admin-shell/src",
+  "tags": ["type:shell"],
+  "implicitDependencies": ["ui", "design-tokens"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "webpack --config apps/admin-shell/webpack.config.cjs --mode production"
+      }
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "continuous": true,
+      "options": {
+        "command": "webpack serve --config apps/admin-shell/webpack.config.cjs --mode development"
+      }
+    }
+  }
+}

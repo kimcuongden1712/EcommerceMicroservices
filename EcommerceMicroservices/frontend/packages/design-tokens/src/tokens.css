@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light;
+  --ink: #142e2c;
+  --muted: #536562;
+  --paper: #f7f8f4;
+  --accent: #14634c;
+  --line: #d5ded6;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+a {
+  color: var(--accent);
+}
+button,
+input,
+select {
+  font: inherit;
+  padding: 0.65rem;
+}
+button {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid #b35d00;
+  outline-offset: 3px;
+}
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  background: white;
+  padding: 1rem;
+}
+.skip-link:focus {
+  top: 0;
+}
+header {
+  padding: 1.25rem max(1rem, calc((100vw - 1200px) / 2));
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+main {
+  max-width: 1200px;
+  padding: 2rem 1rem;
+  margin: auto;
+}
+header a {
+  font-size: 1.3rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+.muted {
+  color: var(--muted);
+}
